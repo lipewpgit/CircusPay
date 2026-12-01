@@ -81,7 +81,7 @@ export async function POST(request: NextRequest) {
   }
 
   webpush.setVapidDetails(
-    process.env.VAPID_SUBJECT || "mailto:suporte@syncpay.app",
+    process.env.VAPID_SUBJECT || "mailto:suporte@zuptos.app",
     publicKey,
     privateKey,
   );
@@ -96,7 +96,7 @@ export async function POST(request: NextRequest) {
         : "Venda aprovada!",
     body: `Valor: ${brl(cents)}`,
     url: "/dashboard",
-    tag: `syncpay-sale-${id}`,
+    tag: `zuptos-sale-${id}`,
   });
 
   let accepted = 0;

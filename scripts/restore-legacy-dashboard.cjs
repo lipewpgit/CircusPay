@@ -47,7 +47,7 @@ page = replaceOnce(
 page = replaceOnce(
   page,
   'src="/icon-192.png"',
-  'src="/syncpay-logo-192.png"',
+  'src="/zuptos-logo-192.png"',
   "install modal logo",
 );
 page = replaceOnce(
@@ -63,16 +63,16 @@ page = replaceOnce(
   "manual test sale card",
 );
 page = page
-  .replaceAll('/sw.js?v=5', '/syncpay-push-v12.js')
-  .replaceAll('/circuspay-mark-transparent.png', '/syncpay-logo.png')
-  .replaceAll('/circuspay-original-v5-192.png', '/syncpay-logo-192.png')
-  .replaceAll('Circus<span className="brand-pay">Pay</span>', 'Sync <span className="brand-pay">Pay</span>')
-  .replaceAll('CIRCUS PAY', 'SYNC PAY')
-  .replaceAll('Circus Pay', 'Sync Pay')
-  .replaceAll('CircusPay', 'Sync Pay')
-  .replaceAll('>CP</span>', '>SP</span>')
-  .replaceAll('Ex.: Curso Circus', 'Ex.: Curso Sync');
+  .replaceAll('/sw.js?v=5', '/zuptos-push-v13.js')
+  .replaceAll('/circuspay-mark-transparent.png', '/zuptos-logo.png')
+  .replaceAll('/circuspay-original-v5-192.png', '/zuptos-logo-192.png')
+  .replaceAll('Circus<span className="brand-pay">Pay</span>', '<span className="brand-pay">Zuptos</span>')
+  .replaceAll('CIRCUS PAY', 'ZUPTOS')
+  .replaceAll('Circus Pay', 'Zuptos')
+  .replaceAll('CircusPay', 'Zuptos')
+  .replaceAll('>CP</span>', '>ZU</span>')
+  .replaceAll('Ex.: Curso Circus', 'Ex.: Curso Zuptos');
 
 fs.writeFileSync(path.join(root, "app/dashboard/page.tsx"), page);
 fs.writeFileSync(path.join(root, "app/dashboard/legacy.css"), css);
-console.log("Sync Pay dashboard restored with production patches.");
+console.log("Zuptos dashboard restored with production patches.");

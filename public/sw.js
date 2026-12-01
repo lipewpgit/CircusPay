@@ -7,9 +7,9 @@ self.addEventListener('push',event=>{
   event.waitUntil(Promise.all([
     self.registration.showNotification(title,{
       body:typeof data.body==='string'?data.body:undefined,
-      icon:'/syncpay-logo-192.png?v=10',
-      badge:'/syncpay-logo-192.png?v=10',
-      tag:data.tag || 'syncpay-sale',
+      icon:'/zuptos-logo-192.png?v=10',
+      badge:'/zuptos-logo-192.png?v=10',
+      tag:data.tag || 'zuptos-sale',
       data:{url:data.url || '/dashboard'}
     }),
     self.clients.matchAll({type:'window',includeUncontrolled:true}).then(clients=>Promise.all(clients.map(client=>client.postMessage({type:'refresh'}))))
